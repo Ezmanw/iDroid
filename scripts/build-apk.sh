@@ -24,7 +24,10 @@ fi
 if [ -z "$VERSION_CODE" ]; then
   VERSION_CODE="$(git rev-list --count HEAD 2>/dev/null)"
   [ -n "$VERSION_CODE" ] || { VERSION_CODE=1; echo "build-apk.sh: no git history: version code 1"; }
+  # Ezmanw fork: stay ahead of upstream's builds so a fork build installs as an update.
+  VERSION_CODE=$((VERSION_CODE + 1000))
 fi
+case "$VERSION_NAME" in *-immersive*) ;; *) VERSION_NAME="$VERSION_NAME-immersive" ;; esac
 # A tool's wrapper may be a batch file rather than a plain file: the Windows SDK ships
 # d8.bat and apksigner.bat, while aapt2 and zipalign ship as .exe, which the shell finds by
 # itself. Take whichever the SDK has, in the order the SDK itself prefers.

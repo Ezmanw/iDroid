@@ -10,4 +10,6 @@
     <string name="phone_points">Lebar %1$d pt · makin kecil angkanya, makin besar antarmuka</string>
     <string name="phone_next_boot">Disimpan. Paksa berhenti iDroid di Pengaturan aplikasi Android lalu buka lagi untuk menerapkannya. Bawaannya 390 pt pada 3×.</string>
     <string name="phone_quality_auto">Otomatis · 2× jika Penghemat Baterai Android aktif saat mulai, jika tidak 3×</string>
+    <string name="phone_immersive">Imersif</string>
+    <string name="phone_immersive_detail">Merentangkan tata letak iPhone dari atas ke bawah pada ponsel yang lebih tinggi dari 21:9, hingga 22.5:9, tanpa bilah hitam. Berlaku saat boot berikutnya.</string>
 </resources>

@@ -11,4 +11,6 @@
     <string name="phone_quality_no_clock">상태 표시줄에 시계 없음</string>
     <string name="phone_pixel_perfect">픽셀 퍼펙트 디스플레이</string>
     <string name="phone_pixel_perfect_detail">화면에 맞으면 iPhone 화면을 1:1 배율로 가운데에 두고 검은 여백을 채웁니다. 창이 작으면 화면에 맞게 축소합니다.</string>
+    <string name="phone_immersive">몰입형</string>
+    <string name="phone_immersive_detail">21:9보다 긴 휴대폰에서 iPhone 화면을 위아래로 가득 채웁니다(최대 22.5:9). 검은 여백이 생기지 않습니다. 다음 부팅부터 적용됩니다.</string>
 </resources>

@@ -24,7 +24,7 @@ fi
 if [ -z "$VERSION_CODE" ]; then
   VERSION_CODE="$(git rev-list --count HEAD 2>/dev/null)"
   [ -n "$VERSION_CODE" ] || { VERSION_CODE=1; echo "build-apk.sh: no git history: version code 1"; }
-  # Ezmanw fork: stay ahead of upstream's builds so a fork build installs as an update.
+  # Ezmanw fork: stay 1000 ahead of upstream's builds so a fork build installs as an update.
   VERSION_CODE=$((VERSION_CODE + 1000))
 fi
 case "$VERSION_NAME" in *-immersive*) ;; *) VERSION_NAME="$VERSION_NAME-immersive" ;; esac

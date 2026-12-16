@@ -4,14 +4,18 @@
 // spec the app's PhoneDisplay makes is accepted, stock through the Immersive toggle's
 // 22.5:9, and nothing taller.
 //   scripts/test-host.sh
+#include <cerrno>
 #include <cstdio>
 #include <initializer_list>
 
 #include "../../kernel/identity.h"
+#include "../../kernel/path.h"
 
-// identity::get() reads the root through path::resolve; these specs never reach it.
+// identity::get() looks for the root's identity file through path::resolve: there is no
+// root here, so the lookup fails (an errno, as path::resolve answers) and the phone's
+// built-in identity stands.
 namespace idroid::path {
-bool resolve(char const*, bool, char*, char*, char const*, bool) { return false; }
+int resolve(const char*, bool, char*, char*, const char*, bool) { return ENOENT; }
 }  // namespace idroid::path
 
 using idroid::identity::configure_display;
